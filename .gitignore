@@ -1,0 +1,8 @@
+QML/datasets/
+**/.venv/
+.venv/
+TextBooks/
+**/.DS_Store
+.DS_Store
+**/.ipynb_checkpoints/
+.ipynb_checkpoints/
